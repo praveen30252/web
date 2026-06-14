@@ -1,0 +1,83 @@
+/* ─────────────────────────────────────────
+   AyurWellness – Responsive
+───────────────────────────────────────── */
+
+/* Tablet */
+@media (max-width: 1024px) {
+    .hero-section { flex-direction: column; text-align: center; min-height: auto; }
+    .hero-btns { justify-content: center; }
+    .hero-image img { width: 280px; }
+    .footer-container { grid-template-columns: 1fr 1fr; }
+    .category-grid { grid-template-columns: repeat(3, 1fr); }
+    .benefits-grid { grid-template-columns: repeat(3, 1fr); }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+    /* Nav */
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: var(--nav-h);
+        left: 0;
+        right: 0;
+        background: #fff;
+        flex-direction: column;
+        padding: .75rem;
+        box-shadow: 0 8px 24px rgba(0,0,0,.1);
+        gap: .15rem;
+        z-index: 999;
+        border-top: 1px solid var(--border);
+    }
+    .nav-links.open { display: flex; }
+    .nav-links > li > a { padding: .7rem 1rem; border-radius: var(--radius-sm); }
+    .mobile-menu-icon { display: flex; }
+    .navbar { position: relative; padding: 0 1rem; }
+    .dropdown-menu { position: static; box-shadow: none; border: none; padding: 0 0 0 1rem; animation: none; }
+    .dropdown:hover .dropdown-menu { display: none; }
+    .dropdown.open .dropdown-menu { display: block; }
+
+    /* Layout */
+    .hero-section { padding: 2.5rem 1.25rem; }
+    .categories-section,
+    .featured-section,
+    .benefits-section { padding: 2rem 1rem; }
+    section { padding: 1.5rem 1rem; }
+    main { padding: 0; }
+
+    /* Grids */
+    .category-grid { grid-template-columns: repeat(2, 1fr); }
+    .benefits-grid { grid-template-columns: repeat(2, 1fr); }
+    .product-grid  { grid-template-columns: repeat(2, 1fr); gap: .9rem; }
+
+    /* Pages */
+    .product-detail   { grid-template-columns: 1fr; gap: 1.5rem; }
+    .checkout-container { grid-template-columns: 1fr; }
+    .cart-container   { grid-template-columns: 1fr; }
+    .form-row         { grid-template-columns: 1fr !important; }
+
+    /* Footer */
+    .footer-container { grid-template-columns: 1fr; gap: 1.5rem; }
+
+    /* Buttons */
+    .product-actions { flex-direction: column; }
+    .product-actions .btn-primary { width: 100%; }
+}
+
+/* Small mobile */
+@media (max-width: 480px) {
+    .product-grid   { grid-template-columns: 1fr; }
+    .category-grid  { grid-template-columns: repeat(2, 1fr); }
+    .hero-image     { display: none; }
+    .hero-content h1 { font-size: 1.65rem; }
+    #toast { white-space: normal; text-align: center; border-radius: 12px; }
+
+    .cart-item { flex-wrap: wrap; }
+    .cart-item-actions { flex-direction: row; width: 100%; justify-content: space-between; }
+
+    .order-header { flex-direction: column; align-items: flex-start; }
+    .order-footer { flex-direction: column; }
+    .order-actions { width: 100%; }
+    .order-actions .btn-secondary,
+    .order-actions .btn-primary { flex: 1; justify-content: center; }
+}

@@ -1,0 +1,190 @@
+/* ─────────────────────────────────────────
+   AyurWellness – Products / Category / Detail
+───────────────────────────────────────── */
+
+/* Products listing */
+.products-section {
+    padding: 2rem 2.5rem;
+    max-width: 1280px;
+    margin: 0 auto;
+}
+
+.products-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: .75rem;
+    margin-bottom: 1.5rem;
+    padding-bottom: 1rem;
+    border-bottom: 2px solid #f3f4f6;
+}
+.products-header h2 { font-size: 1.5rem; color: #1a1f2e; }
+.product-count {
+    background: #f0fdf4;
+    color: #166534;
+    padding: .3rem .9rem;
+    border-radius: 20px;
+    font-size: .8rem;
+    font-weight: 600;
+    border: 1px solid #bbf7d0;
+}
+
+/* Filters */
+.filters-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    flex-wrap: wrap;
+    background: #f8fafc;
+    padding: .85rem 1.25rem;
+    border-radius: 12px;
+    margin-bottom: 1.5rem;
+    border: 1px solid #f1f5f9;
+}
+.category-filters { display: flex; flex-wrap: wrap; gap: .5rem; }
+
+.filter-tag {
+    padding: .38rem .9rem;
+    border-radius: 20px;
+    background: #fff;
+    border: 1.5px solid #e5e7eb;
+    color: #374151;
+    font-size: .82rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all .2s;
+    text-decoration: none;
+    white-space: nowrap;
+}
+.filter-tag:hover { border-color: var(--primary, #4caf50); color: var(--primary, #4caf50); }
+.filter-tag.active { background: var(--primary, #4caf50); color: #fff; border-color: var(--primary, #4caf50); }
+
+.sort-control select {
+    padding: .42rem .85rem;
+    border: 1.5px solid #e5e7eb;
+    border-radius: 8px;
+    font-family: 'Poppins', sans-serif;
+    font-size: .84rem;
+    background: #fff;
+    cursor: pointer;
+    color: #374151;
+    outline: none;
+    transition: border-color .2s;
+}
+.sort-control select:focus { border-color: var(--primary, #4caf50); }
+
+/* Product Detail */
+.product-detail {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+    max-width: 1100px;
+    margin: 1.5rem auto 3rem;
+    padding: 0 2rem;
+}
+
+.product-detail-img {
+    position: sticky;
+    top: 90px;
+    height: fit-content;
+}
+.product-detail-img img {
+    width: 100%;
+    border-radius: 18px;
+    object-fit: cover;
+    aspect-ratio: 1;
+    max-height: 500px;
+    box-shadow: 0 8px 32px rgba(0,0,0,.1);
+}
+
+.product-detail-info h1 { font-size: 1.8rem; margin: .25rem 0 .5rem; }
+.product-detail-info .product-price.large { font-size: 2rem; font-weight: 700; color: #166534; margin: .25rem 0 1rem; }
+.product-rating.large { font-size: 1.1rem; }
+.product-description { color: #4b5563; line-height: 1.9; margin: 1rem 0; font-size: .95rem; }
+
+.stock-info {
+    font-size: .88rem;
+    font-weight: 600;
+    padding: .4rem .9rem;
+    border-radius: 8px;
+    display: inline-block;
+    margin: .5rem 0 1rem;
+}
+.in-stock  { background: #f0fdf4; color: #166534; border: 1px solid #bbf7d0; }
+.out-of-stock { background: #fef2f2; color: #dc2626; border: 1px solid #fecaca; }
+
+.quantity-selector {
+    display: flex;
+    align-items: center;
+    gap: .6rem;
+    margin: 1rem 0;
+}
+.qty-btn {
+    width: 38px;
+    height: 38px;
+    border: 1.5px solid #e5e7eb;
+    background: #fff;
+    border-radius: 8px;
+    font-size: 1.1rem;
+    cursor: pointer;
+    transition: border-color .2s, background .2s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.qty-btn:hover { border-color: var(--primary, #4caf50); background: #f0fdf4; }
+#qty-input {
+    width: 64px;
+    text-align: center;
+    padding: .4rem;
+    border: 1.5px solid #e5e7eb;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-family: 'Poppins', sans-serif;
+}
+
+.product-detail-actions {
+    display: flex;
+    gap: .75rem;
+    flex-wrap: wrap;
+    margin-top: .75rem;
+}
+
+/* Related products */
+.related-products {
+    padding: 2rem 2.5rem 3rem;
+    max-width: 1280px;
+    margin: 0 auto;
+}
+.related-products h2 { margin-bottom: 1.25rem; }
+
+/* Search page */
+.search-section { padding: 2rem; max-width: 860px; margin: 0 auto; }
+.search-box-wrap { margin-bottom: 2rem; }
+.search-form-big { display: flex; gap: .75rem; }
+.search-input-big {
+    flex: 1;
+    min-width: 0;
+    padding: .85rem 1.25rem;
+    border: 2px solid #e5e7eb;
+    border-radius: 50px;
+    font-family: 'Poppins', sans-serif;
+    font-size: .97rem;
+    outline: none;
+    transition: border-color .2s, box-shadow .2s;
+    color: #1a1f2e;
+}
+.search-input-big:focus {
+    border-color: var(--primary, #4caf50);
+    box-shadow: 0 0 0 3px rgba(76,175,80,.1);
+}
+
+@media (max-width: 768px) {
+    .products-section { padding: 1.5rem 1rem; }
+    .product-detail { grid-template-columns: 1fr; padding: 0 1rem; }
+    .product-detail-img { position: static; }
+    .filters-bar { flex-direction: column; align-items: flex-start; }
+    .related-products { padding: 1.5rem 1rem 2rem; }
+}

@@ -1,0 +1,43 @@
+# User data - contains sensitive information
+data/users.json
+data/cart.json
+data/orders.json
+
+# Keep products.json in version control as it's catalog data
+# data/products.json
+
+# PHP session files
+sessions/
+
+# Logs
+*.log
+error_log
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Backup files
+*.bak
+*.backup
+backup/
+
+# Environment files
+.env
+.env.local
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Test files (optional)
+test_results.json

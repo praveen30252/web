@@ -1,0 +1,9 @@
+[
+    {
+        "id": 1,
+        "username": "admin",
+        "email": "admin@ayurwellness.com",
+        "password": "$2y$10$Sy.tWUxOd901Y61e.ptce.KBkxNdxdLj97bwIVFgxVO.jkdYd1SqK",
+        "created_at": "2024-01-01 00:00:00"
+    }
+]

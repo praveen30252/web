@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout - Ayurvedic Wellness</title>
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="../assets/css/checkout.css">
+    <link rel="stylesheet" href="../assets/css/responsive.css">
+</head>
+<body>
+    <header class="sticky-nav">
+        <nav class="navbar">
+            <div class="logo">
+                <a href="home.html">AyurWellness</a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="home.html">Home</a></li>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="cart.html">Cart</a></li>
+                <li><a href="orders.html">Orders</a></li>
+                <li class="auth-link" id="login-link"><a href="login.html">Login</a></li>
+                <li class="auth-link" id="signup-link"><a href="signup.html">Signup</a></li>
+                <li class="auth-link" id="logout-link" style="display: none;"><a href="../actions/logout.php">Logout</a></li>
+            </ul>
+            <div class="mobile-menu-icon">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="checkout-section">
+            <h2>Checkout</h2>
+            <div class="checkout-container">
+                <div class="checkout-form">
+                    <h3>Shipping Information</h3>
+                    <form id="checkout-form">
+                        <div class="input-group">
+                            <input type="text" id="fullname" name="fullname" required>
+                            <label for="fullname">Full Name</label>
+                        </div>
+                        <div class="input-group">
+                            <input type="text" id="address" name="address" required>
+                            <label for="address">Address</label>
+                        </div>
+                        <div class="input-group">
+                            <input type="text" id="city" name="city" required>
+                            <label for="city">City</label>
+                        </div>
+                        <div class="input-group">
+                            <input type="text" id="state" name="state" required>
+                            <label for="state">State</label>
+                        </div>
+                        <div class="input-group">
+                            <input type="text" id="pincode" name="pincode" required>
+                            <label for="pincode">Pincode</label>
+                        </div>
+                        <div class="input-group">
+                            <input type="tel" id="mobile" name="mobile" required>
+                            <label for="mobile">Mobile Number</label>
+                        </div>
+                        <div class="input-group">
+                            <input type="email" id="email" name="email" required>
+                            <label for="email">Email</label>
+                        </div>
+
+                        <h3>Payment Method</h3>
+                        <div class="payment-options">
+                            <label><input type="radio" name="payment_method" value="cod" checked> Cash on Delivery</label>
+                            <label><input type="radio" name="payment_method" value="upi"> UPI</label>
+                            <label><input type="radio" name="payment_method" value="card"> Card Payment</label>
+                        </div>
+                        
+                        <button type="submit" class="btn-primary">Place Order</button>
+                    </form>
+                </div>
+                <div class="order-summary">
+                    <h3>Order Summary</h3>
+                    <div id="summary-items">
+                        <!-- Summary items will be loaded here -->
+                    </div>
+                    <div class="summary-row total">
+                        <span>Total</span>
+                        <span id="summary-total-price">$0.00</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+    </footer>
+    <div id="toast"></div>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="../assets/js/main.js"></script>
+    <script src="../assets/js/checkout.js"></script>
+</body>
+</html>

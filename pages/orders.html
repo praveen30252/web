@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Orders - Ayurvedic Wellness</title>
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="../assets/css/orders.css">
+    <link rel="stylesheet" href="../assets/css/responsive.css">
+</head>
+<body>
+    <header class="sticky-nav">
+        <nav class="navbar">
+            <div class="logo">
+                <a href="home.html">AyurWellness</a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="home.html">Home</a></li>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="cart.html">Cart</a></li>
+                <li><a href="orders.html">Orders</a></li>
+                <li class="auth-link" id="login-link"><a href="login.html">Login</a></li>
+                <li class="auth-link" id="signup-link"><a href="signup.html">Signup</a></li>
+                <li class="auth-link" id="logout-link" style="display: none;"><a href="../actions/logout.php">Logout</a></li>
+            </ul>
+            <div class="mobile-menu-icon">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="orders-section">
+            <h2>My Orders</h2>
+            <div class="orders-container" id="orders-container">
+                <!-- Orders will be loaded here by JavaScript -->
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+    </footer>
+    <div id="toast"></div>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="../assets/js/main.js"></script>
+    <script src="../assets/js/orders.js"></script>
+</body>
+</html>

@@ -1,0 +1,10 @@
+<svg width="300" height="300" xmlns="http://www.w3.org/2000/svg">
+  <rect width="300" height="300" fill="#F3E5F5"/>
+  <path d="M 100 200 Q 120 150 150 120 Q 180 150 200 200" fill="none" stroke="#9C27B0" stroke-width="3"/>
+  <circle cx="150" cy="120" r="25" fill="#BA68C8"/>
+  <circle cx="130" cy="140" r="15" fill="#BA68C8"/>
+  <circle cx="170" cy="140" r="15" fill="#BA68C8"/>
+  <rect x="110" y="210" width="80" height="50" rx="5" fill="#CE93D8"/>
+  <text x="150" y="260" font-size="20" fill="#6A1B9A" text-anchor="middle" font-weight="bold">Giloy Juice</text>
+  <text x="150" y="285" font-size="12" fill="#666" text-anchor="middle">₹1299</text>
+</svg>

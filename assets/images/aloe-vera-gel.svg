@@ -1,0 +1,7 @@
+<svg width="300" height="300" xmlns="http://www.w3.org/2000/svg">
+  <rect width="300" height="300" fill="#E8F5E9"/>
+  <circle cx="150" cy="100" r="50" fill="#4CAF50"/>
+  <ellipse cx="150" cy="200" rx="60" ry="40" fill="#81C784"/>
+  <text x="150" y="260" font-size="20" fill="#388E3C" text-anchor="middle" font-weight="bold">Aloe Vera Gel</text>
+  <text x="150" y="285" font-size="12" fill="#666" text-anchor="middle">₹799</text>
+</svg>

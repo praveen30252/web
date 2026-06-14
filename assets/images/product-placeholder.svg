@@ -1,0 +1,7 @@
+<svg width="300" height="300" xmlns="http://www.w3.org/2000/svg">
+  <rect width="300" height="300" fill="#F5F5DC"/>
+  <rect x="50" y="50" width="200" height="200" rx="10" fill="#E8F5E9" stroke="#4CAF50" stroke-width="2"/>
+  <circle cx="150" cy="120" r="40" fill="#C8E6C9"/>
+  <path d="M 120 160 Q 150 180 180 160" fill="none" stroke="#4CAF50" stroke-width="2"/>
+  <text x="150" y="230" font-size="14" fill="#388E3C" text-anchor="middle" font-weight="bold">Ayurvedic Product</text>
+</svg>
